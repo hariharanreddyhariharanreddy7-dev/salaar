@@ -1,0 +1,20 @@
+
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KLH-AI Tutor</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><div class="logo">KLH</div><div><b>KLH-AI Tutor</b><small>One Tutor, Every Course</small></div></div><div class="status"><span class="dot"></span><span id="mode">READY</span></div></header>
+<main>
+<section class="top"><div><p class="eyebrow">YOUR PERSONAL AI LECTURER</p><h1>Learn anything.<br><em>One course at a time.</em></h1><p class="muted">Choose a course, ask questions, and let your AI tutor teach with slides and voice.</p></div><div class="robot-wrap"><div class="robot"><div class="antenna"></div><div class="robot-head"><i></i><i></i><b></b></div><div class="robot-body"><span>KLH</span></div></div><div class="hello">Hi! Ready to learn? 👋</div></div></section>
+<section class="workspace">
+<aside class="panel controls"><h2>Start learning</h2><label>Course</label><select id="course"></select><label>Topic</label><input id="topic" value="Database Normalisation" placeholder="Enter a topic"><label>Level</label><select id="level"><option>beginner</option><option>intermediate</option><option>exam</option></select>
+<button class="primary" id="teach">✦ Build my lesson</button><hr><h3>Course materials</h3><p class="muted small">Upload PDF or TXT course notes (max 15 MB).</p><input type="file" id="upload" accept=".pdf,.txt"><button class="secondary" id="uploadBtn">Upload source</button><p id="uploadMsg" class="small muted"></p></aside>
+<section class="panel lesson"><div class="lesson-head"><div><p class="eyebrow">LIVE LESSON</p><h2 id="lessonTitle">Your lesson will appear here</h2></div><button class="secondary" id="download" disabled>↓ Download PPTX</button></div>
+<div id="empty" class="empty"><div class="empty-icon">✧</div><h3>Your AI lesson space</h3><p>Choose a topic and click “Build my lesson”.</p></div>
+<div id="slideArea" hidden><div class="slide"><div class="slide-tag">KLH • AI GENERATED LESSON</div><h2 id="slideTitle"></h2><ul id="bullets"></ul><div class="source" id="slideSource"></div></div><div class="narration" id="narration"></div>
+<div class="player"><button id="prev">←</button><button class="play" id="play">▶</button><button id="next">→</button><span id="counter">Slide 1 / 1</span><span class="grow"></span><select id="speed"><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select></div></div>
+</section>
+<aside class="panel ask"><h2>Ask the tutor</h2><p class="muted small">Answers are grounded in the selected course sources.</p><div id="chat" class="chat"><div class="bubble bot">Hello! Upload your course notes, then ask me anything from them.</div></div><div class="askbox"><input id="question" placeholder="Ask a course question…"><button id="askBtn">➤</button></div><button class="secondary full" id="quizBtn">Generate 5-question quiz</button><div id="quiz"></div></aside>
+</section>
+<footer>KLH-AI Tutor · Course-grounded learning · Keep API keys on the server</footer>
+</main><script src="/app.js"></script></body></html>

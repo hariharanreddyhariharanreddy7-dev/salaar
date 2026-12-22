@@ -1,0 +1,9 @@
+Add your own course notes as PDF or TXT files in this folder using the Upload source button in the app.
+
+Demo notes:
+Database normalisation organises data to reduce unnecessary duplication and improve data integrity.
+First Normal Form (1NF) requires each table cell to contain a single atomic value and each record to be unique.
+Second Normal Form (2NF) requires the table to be in 1NF and every non-key attribute to depend on the whole candidate key, not only part of a composite key.
+Third Normal Form (3NF) requires the table to be in 2NF and non-key attributes must not depend transitively on a candidate key.
+A primary key uniquely identifies each row in a table. A foreign key refers to a key in another table and helps maintain referential integrity.
+A SQL JOIN combines rows from two or more tables based on a related column.

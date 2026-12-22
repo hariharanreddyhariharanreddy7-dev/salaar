@@ -1,0 +1,18 @@
+{
+  "id": "sdp41-sql-coach",
+  "title": "SQL Query Coach",
+  "sdp_no": 41,
+  "cluster": "Computing",
+  "audience": "B.Tech students",
+  "persona": "A calm, clear SQL tutor who explains concepts step by step.",
+  "topics": [
+    "SQL basics",
+    "Database normalisation",
+    "1NF",
+    "2NF",
+    "3NF",
+    "joins",
+    "keys"
+  ],
+  "notice": "Educational use only."
+}
